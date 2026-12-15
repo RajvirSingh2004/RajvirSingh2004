@@ -41,18 +41,26 @@
 > ## Tools
 <p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
+
 ## 🔗 Connect with Me
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/rajvir-singh-a43527388/](https://www.linkedin.com/in/rajvir-singh-a43527388/)" target="\_blank">     \<img src="[https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg](https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg)" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;"/>   \</a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/rajvir-singh-a43527388/" target="_blank">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;"/>
+  </a>
 
-&#x20; \<a href="mailto\:rajvirsingh2528\@gmail.com">     \<img src="[https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg](https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg)" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/>   \</a>
+  <a href="mailto:rajvirsingh2528@gmail.com">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/>
+  </a>
 
-&#x20; \<a href="[https://rajvirsingh21.is-a.dev/](https://rajvirsingh21.is-a.dev/)" target="\_blank">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-black?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-black?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/>
+  <a href="https://rajvirsingh21.is-a.dev/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-black?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+</p>
+vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-black?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/>
 &#x20; \</a>
 \</p>
 
   <!---->
 </div>
 
-<p align="center"><sub>Rajvir Singh · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=rajvirsingh2004">GitSkins</a></sub></p>
