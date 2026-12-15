@@ -52,9 +52,7 @@
   <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=rajvirsingh2528@gmail.com" target="_blank">
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="48" height="48"/>
   </a>
-  <a href="https://rajvirsingh21.is-a.dev/" target="_blank">
-    <img src="https://img.shields.io/badge/PORTFOLIO-VISIT%20WEBSITE-black?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"/>
-  </a>
+ 
 </p>
 
 
